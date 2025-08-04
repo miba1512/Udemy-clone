@@ -1,0 +1,153 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: #f9f9f9;
+  color: #333;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background-color: #fff;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  color: #a435f0;
+}
+
+.search-box {
+  flex: 1;
+  margin: 0 20px;
+  padding: 8px 12px;
+  font-size: 16px;
+}
+
+.nav-links a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+}
+
+.hero {
+  background-color: #a435f0;
+  color: #fff;
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.hero h1 {
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+
+.hero button {
+  padding: 10px 20px;
+  background: #fff;
+  color: #a435f0;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.categories {
+  padding: 40px 20px;
+  background-color: #fff;
+}
+
+.categories h2 {
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+.category-list {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.category {
+  background-color: #eee;
+  padding: 15px 25px;
+  border-radius: 5px;
+  font-weight: 500;
+  transition: background-color 0.4s ease, color 0.4s ease;
+}
+
+
+.courses {
+  padding: 40px 20px;
+}
+
+.courses h2 {
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+.course-grid {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.course-card {
+  background: #fff;
+  width: 200px;
+  padding: 15px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  border-radius: 5px;
+}
+
+.course-card img {
+  width: 100%;
+  border-radius: 5px;
+  margin-bottom: 10px;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background-color: #f0f0f0;
+  margin-top: 40px;
+}
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes colorFade {
+  0% {
+    background-color: #eee;
+    color: #333;
+  }
+  100% {
+    background-color: #a435f0;
+    color: #fff;
+  }
+}
+
+.animate {
+  animation: fadeInUp 0.8s ease forwards, colorFade 1.2s ease forwards;
+  opacity: 0;
+}
